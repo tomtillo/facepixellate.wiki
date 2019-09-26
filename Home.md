@@ -2,7 +2,7 @@
 Detect and pixellate faces in the picture, with varying pixel size 
 
 Latest Version = 1.2.1
-
+![](https://github.com/tomtillo/facepixellate/blob/master/Screenshot%20from%202019-09-26%2019-45-30.png)
 ## Installation
 `pip install facepixellate`
 
